@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 800 220">
+  <style>
+    .col-1 { display: none; }
+    .col-2 { display: none; }
+    .col-4 { display: block; }
+
+    @media (max-width: 600px) {
+      .col-4 { display: none; }
+      .col-2 { display: none; }
+      .col-1 { display: block; }
+    }
+
+    @media (min-width: 601px) and (max-width: 900px) {
+      .col-4 { display: none; }
+      .col-1 { display: none; }
+      .col-2 { display: block; }
+    }
+
+    rect { rx: 8; }
+    text {
+      font-family: system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      dominant-baseline: middle;
+      text-anchor: middle;
+    }
+  </style>
+
+  <!-- 1-column layout -->
+  <g class="col-1">
+    <rect x="10" y="10"  width="200" height="44" fill="#AFA9EC"/>
+    <rect x="10" y="64"  width="200" height="44" fill="#5DCAA5"/>
+    <rect x="10" y="118" width="200" height="44" fill="#F0997B"/>
+    <rect x="10" y="172" width="200" height="44" fill="#85B7EB"/>
+    <text x="110" y="32"  fill="#3C3489">Alpha</text>
+    <text x="110" y="86"  fill="#085041">Beta</text>
+    <text x="110" y="140" fill="#712B13">Gamma</text>
+    <text x="110" y="194" fill="#0C447C">Delta</text>
+  </g>
+
+  <!-- 2-column layout -->
+  <g class="col-2">
+    <rect x="10"  y="10" width="380" height="90" fill="#AFA9EC"/>
+    <rect x="410" y="10" width="380" height="90" fill="#5DCAA5"/>
+    <rect x="10"  y="110" width="380" height="90" fill="#F0997B"/>
+    <rect x="410" y="110" width="380" height="90" fill="#85B7EB"/>
+    <text x="200" y="55"  fill="#3C3489">Alpha</text>
+    <text x="600" y="55"  fill="#085041">Beta</text>
+    <text x="200" y="155" fill="#712B13">Gamma</text>
+    <text x="600" y="155" fill="#0C447C">Delta</text>
+  </g>
+
+  <!-- 4-column layout -->
+  <g class="col-4">
+    <rect x="10"  y="10" width="180" height="200" fill="#AFA9EC"/>
+    <rect x="210" y="10" width="180" height="200" fill="#5DCAA5"/>
+    <rect x="410" y="10" width="180" height="200" fill="#F0997B"/>
+    <rect x="610" y="10" width="180" height="200" fill="#85B7EB"/>
+    <text x="100" y="110" fill="#3C3489">Alpha</text>
+    <text x="300" y="110" fill="#085041">Beta</text>
+    <text x="500" y="110" fill="#712B13">Gamma</text>
+    <text x="700" y="110" fill="#0C447C">Delta</text>
+  </g>
+</svg>
